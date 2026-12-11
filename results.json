@@ -15,9 +15,9 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "canada7.ca",
+      "domain": "canada1.ca",
       "dns_ns": [
-        "ams-ns1.websitehostserver.net"
+        "ns1.bodis.com"
       ],
       "dns_a": [
         "!ServFail"
@@ -26,6 +26,16 @@
         "!ServFail"
       ],
       "dns_mx": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "canada7.ca",
+      "dns_ns": [
+        "ams-ns1.websitehostserver.net"
+      ],
+      "dns_a": [
         "!ServFail"
       ]
     },
@@ -94,10 +104,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "147.79.72.140"
+        "145.223.124.69"
       ],
       "dns_aaaa": [
-        "2a02:4780:4a:f532:49f3:73ee:e1a8:de9a"
+        "2a02:4780:4a:db45:8539:bc24:2f98:6b1"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -303,13 +313,6 @@
       ],
       "dns_mx": [
         "canadau-ca.mail.protection.outlook.com"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "canada1.ca",
-      "dns_ns": [
-        "ns1.bodis.com"
       ]
     },
     {
@@ -545,7 +548,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -982,7 +985,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1038,7 +1041,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1072,19 +1075,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cfc-swc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cfc-swc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -1101,13 +1091,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cfc-swc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "cfc-swc.tgc.ca",
+      "dns_ns": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cfc-swc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1127,7 +1137,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1204,7 +1214,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1260,7 +1270,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1273,7 +1283,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -1294,19 +1304,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cihr-irsc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cihr-irsc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -1323,13 +1320,36 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cihr-irsc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "cihr-irsc.tgc.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cihr-irsc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1349,7 +1369,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1426,7 +1446,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1482,7 +1502,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1516,15 +1536,12 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cra-arc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "cra-arc.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
+        "!ServFail"
       ],
-      "dns_mx": [
-        ""
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -1546,9 +1563,15 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cra-arc.tgc.ca",
-      "dns_aaaa": [
-        "!ServFail"
+      "domain": "cra-arc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -1558,7 +1581,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1578,7 +1601,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1684,7 +1707,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1740,7 +1763,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1774,15 +1797,9 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "crtc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "crtc.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
+        "!ServFail"
       ]
     },
     {
@@ -1803,13 +1820,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "crtc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "crtc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1829,7 +1859,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1906,7 +1936,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1962,7 +1992,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -1975,7 +2005,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -1996,19 +2026,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cyber.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cyber.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -2025,13 +2042,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cyber.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "cyber.tgc.ca",
+      "dns_ns": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cyber.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2051,7 +2088,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2087,10 +2124,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "145.223.124.170"
+        "147.79.72.127"
       ],
       "dns_aaaa": [
-        "2a02:4780:4a:9bea:de49:be03:6232:fa6"
+        "2a02:4780:4a:d776:6e48:7b1a:cea1:9580"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -2270,7 +2307,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2341,7 +2378,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2397,7 +2434,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2431,19 +2468,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "irb-cisr.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "irb-cisr.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -2460,13 +2484,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "irb-cisr.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "irb-cisr.tgc.ca",
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "irb-cisr.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2486,7 +2530,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2526,7 +2570,20 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "library-archives.canada1.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "library-archives.canada7.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ]
@@ -2670,7 +2727,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2723,7 +2780,7 @@
         "ns1.parklogic.com"
       ],
       "dns_a": [
-        "162.4.84.255"
+        "162.4.84.215"
       ],
       "dns_mx": [
         "mx156.hostedmxserver.com"
@@ -2927,7 +2984,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -2983,7 +3040,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3017,19 +3074,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "mpcc-cppm.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "mpcc-cppm.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -3046,13 +3090,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "mpcc-cppm.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "mpcc-cppm.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3072,7 +3129,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3410,19 +3467,6 @@
     },
     {
       "fuzzer": "vowel-swap",
-      "domain": "naturi.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "vowel-swap",
       "domain": "natare.ca",
       "dns_ns": [
         "ns29.domaincontrol.com"
@@ -3432,6 +3476,19 @@
       ],
       "dns_mx": [
         "d344233a.ess.barracudanetworks.com"
+      ]
+    },
+    {
+      "fuzzer": "vowel-swap",
+      "domain": "naturi.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     }
   ],
@@ -3479,7 +3536,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3535,7 +3592,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3569,19 +3626,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "ncc-ccn.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "ncc-ccn.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -3598,13 +3642,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "ncc-ccn.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "ncc-ccn.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3624,7 +3681,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -3664,7 +3721,10 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "northern-pipeline.canada7.ca",
+      "domain": "northern-pipeline.canada1.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -3811,7 +3871,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4034,11 +4094,14 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "nrc.canada7.ca",
+      "domain": "nrc.canada1.ca",
       "dns_ns": [
         "!ServFail"
       ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -4181,7 +4244,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4448,7 +4511,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4504,7 +4567,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4538,19 +4601,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "nrc-cnrc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "nrc-cnrc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -4567,13 +4617,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "nrc-cnrc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "nrc-cnrc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4593,7 +4656,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4680,7 +4743,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4736,7 +4799,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4770,19 +4833,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "nsira-ossnr.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "nsira-ossnr.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -4799,13 +4849,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "nsira-ossnr.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "nsira-ossnr.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4825,7 +4888,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4902,7 +4965,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4958,7 +5021,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -4992,15 +5055,12 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "otc-cta.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "otc-cta.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
+        "!ServFail"
       ],
-      "dns_mx": [
-        ""
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -5021,13 +5081,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "otc-cta.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "otc-cta.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5047,7 +5120,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5124,7 +5197,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5180,7 +5253,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5214,15 +5287,9 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "pco.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "pco.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
+        "!ServFail"
       ]
     },
     {
@@ -5244,9 +5311,15 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "pco.tgc.ca",
+      "domain": "pco.gvc.ca",
       "dns_ns": [
-        "!ServFail"
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -5256,7 +5329,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5276,7 +5349,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5353,7 +5426,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5409,7 +5482,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5443,19 +5516,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "pm.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "pm.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -5472,13 +5532,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "pm.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "pm.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5498,7 +5571,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5534,10 +5607,10 @@
         "aster.dns-parking.com"
       ],
       "dns_a": [
-        "147.79.72.102"
+        "147.79.79.253"
       ],
       "dns_aaaa": [
-        "2a02:4780:4a:2f81:7a0:e3d4:e58e:8ad2"
+        "2a02:4780:4a:6972:54a8:f72d:e7cd:ffe0"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -5591,7 +5664,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5647,7 +5720,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5681,19 +5754,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "pmprb-cepmb.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "pmprb-cepmb.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -5710,13 +5770,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "pmprb-cepmb.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "pmprb-cepmb.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5736,7 +5809,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5810,7 +5883,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5866,7 +5939,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5900,19 +5973,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "publications.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "publications.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -5929,13 +5989,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "publications.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "publications.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -5955,7 +6028,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6032,7 +6105,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6088,7 +6161,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6122,19 +6195,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "science.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "science.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -6151,13 +6211,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "science.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "science.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6177,7 +6250,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6215,7 +6288,10 @@
         "ns1.d-zone.ca"
       ],
       "dns_a": [
-        "20.43.19.119"
+        "162.159.142.223"
+      ],
+      "dns_aaaa": [
+        "2606:4700:7::2d2"
       ],
       "dns_mx": [
         "tbssct-gc-ca0i.mail.protection.outlook.com"
@@ -6254,7 +6330,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6310,7 +6386,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6323,7 +6399,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -6344,19 +6420,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "tbs-sct.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "tbs-sct.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -6373,13 +6436,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "tbs-sct.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "tbs-sct.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6399,7 +6475,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6473,7 +6549,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6529,7 +6605,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6563,19 +6639,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "travel.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "travel.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -6592,13 +6655,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "travel.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "travel.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6618,7 +6694,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6654,7 +6730,7 @@
         "ns1.hastydns.com"
       ],
       "dns_a": [
-        "69.162.80.62"
+        "69.162.80.56"
       ]
     }
   ],
@@ -6702,7 +6778,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6758,7 +6834,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6792,19 +6868,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "weather.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "weather.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -6821,13 +6884,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "weather.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "weather.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6847,7 +6923,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6940,7 +7016,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -6996,7 +7072,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7030,19 +7106,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "acoa-apeca.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "acoa-apeca.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -7059,13 +7122,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "acoa-apeca.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "acoa-apeca.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7085,7 +7161,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7574,7 +7650,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7630,7 +7706,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7664,19 +7740,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "agr.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "agr.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -7693,13 +7756,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "agr.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "agr.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7719,7 +7795,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7803,7 +7879,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7859,7 +7935,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7893,32 +7969,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "asc-csa.tgc.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "insertion",
-      "domain": "asc-csa.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "asc-csa.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -7935,13 +7985,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "asc-csa.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "asc-csa.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -7961,7 +8024,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -8178,6 +8241,16 @@
     },
     {
       "fuzzer": "bitsquatting",
+      "domain": "bdk.ca",
+      "dns_ns": [
+        "ns1.whc.ca"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
       "domain": "bda.ca",
       "dns_ns": [
         "gloria.ns.cloudflare.com"
@@ -8212,7 +8285,7 @@
         "ns1.siteground.net"
       ],
       "dns_a": [
-        "34.120.190.48"
+        "34.149.120.3"
       ],
       "dns_mx": [
         "mx10.antispam.mailspamprotection.com"
@@ -8288,13 +8361,6 @@
       ],
       "dns_mx": [
         "emailfwd.bdg.ca"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "bdk.ca",
-      "dns_ns": [
-        "ns1.whc.ca"
       ]
     },
     {
@@ -8489,7 +8555,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -8763,7 +8829,7 @@
         "168.62.20.37"
       ],
       "dns_mx": [
-        "Q26W5YCQ6MXPQ7AVRIMN55SSHIMECBYMDHFFQRP7QM37ZPU5EBMA.MX-VERIFICATION.google.com"
+        "Q26W5YCQ6MXPQ7AVRIMN55SSHIMECBYMDHFFQRP7QM37ZPU5EBMA.MX-VERIFICATION.GOOGLE.COM"
       ]
     },
     {
@@ -8889,7 +8955,7 @@
         "ns-1258.awsdns-29.org"
       ],
       "dns_a": [
-        "3.171.76.109"
+        "3.162.174.123"
       ],
       "dns_mx": [
         "mh1.cpg-gpc.ca"
@@ -8973,7 +9039,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9029,7 +9095,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9062,23 +9128,13 @@
       ]
     },
     {
-      "fuzzer": "homoglyph",
-      "domain": "cannor.ge.ca",
-      "dns_ns": [
-        "!ServFail"
-      ]
-    },
-    {
       "fuzzer": "insertion",
-      "domain": "cannor.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "cannor.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
+        "!ServFail"
       ],
-      "dns_mx": [
-        ""
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -9099,13 +9155,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cannor.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cannor.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9125,7 +9194,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9160,7 +9229,7 @@
       "fuzzer": "*original",
       "domain": "cas-satj.gc.ca",
       "dns_ns": [
-        "gocns-pdp.gc.ca"
+        "ns10.ent.global.gc.ca"
       ],
       "dns_mx": [
         "mail.fct-cf.gc.ca"
@@ -9199,7 +9268,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9255,7 +9324,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9289,19 +9358,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cas-satj.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cas-satj.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -9318,13 +9374,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cas-satj.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cas-satj.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9344,7 +9413,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9421,7 +9490,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9477,7 +9546,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9490,7 +9559,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -9511,19 +9580,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "catsa-acsta.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "catsa-acsta.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -9540,13 +9596,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "catsa-acsta.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "catsa-acsta.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9566,7 +9635,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9643,7 +9712,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9699,7 +9768,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9733,19 +9802,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cb-cda.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cb-cda.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -9762,13 +9818,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cb-cda.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cb-cda.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9788,7 +9857,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -9826,7 +9895,7 @@
         "a1-29.akam.net"
       ],
       "dns_a": [
-        "184.25.36.212"
+        "23.43.211.31"
       ],
       "dns_mx": [
         "eu-smtp-inbound-1.mimecast.com"
@@ -9859,32 +9928,6 @@
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "cbcb.ca",
-      "dns_ns": [
-        "ns1.dan.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "cbcu.ca",
-      "dns_ns": [
-        "ns1.central1.com"
-      ],
-      "dns_a": [
-        "13.32.179.51"
-      ],
-      "dns_aaaa": [
-        "2600:9000:2009:0:b:8f7b:67c0:93a1"
-      ],
-      "dns_mx": [
-        "d402294.a.ess.ca.barracudanetworks.com"
       ]
     },
     {
@@ -9954,6 +9997,32 @@
       ],
       "dns_a": [
         "165.227.41.70"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "cbcb.ca",
+      "dns_ns": [
+        "ns1.dan.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "cbcu.ca",
+      "dns_ns": [
+        "ns1.central1.com"
+      ],
+      "dns_a": [
+        "18.161.156.128"
+      ],
+      "dns_aaaa": [
+        "2600:9000:2464:3000:b:8f7b:67c0:93a1"
+      ],
+      "dns_mx": [
+        "d402294.a.ess.ca.barracudanetworks.com"
       ]
     },
     {
@@ -10286,7 +10355,7 @@
         "a1-188.akam.net"
       ],
       "dns_a": [
-        "23.218.216.199"
+        "23.195.81.162"
       ],
       "dns_mx": [
         "mxa-00146707.gslb.pphosted.com"
@@ -10362,19 +10431,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "fcbc.ca",
-      "dns_ns": [
-        "ns1.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cbhc.ca",
       "dns_ns": [
         "ns1.bubbleuphosting.ca"
@@ -10410,6 +10466,19 @@
       ],
       "dns_mx": [
         "cvbc-ca.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "fcbc.ca",
+      "dns_ns": [
+        "ns1.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -10675,19 +10744,6 @@
     },
     {
       "fuzzer": "various",
-      "domain": "cbcca.com",
-      "dns_ns": [
-        "ns1.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "various",
       "domain": "cbcca.ca",
       "dns_ns": [
         "ns33.domaincontrol.com"
@@ -10697,6 +10753,19 @@
       ],
       "dns_mx": [
         "cbcca-ca.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "various",
+      "domain": "cbcca.com",
+      "dns_ns": [
+        "ns1.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -10754,7 +10823,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -10810,7 +10879,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -10844,19 +10913,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cbsa-asfc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cbsa-asfc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -10873,13 +10929,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cbsa-asfc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cbsa-asfc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -10899,7 +10968,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -10999,7 +11068,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -11055,7 +11124,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -11068,7 +11137,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -11089,19 +11158,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "ccbn-nbc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "ccbn-nbc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -11118,13 +11174,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "ccbn-nbc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "ccbn-nbc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -11144,7 +11213,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -11285,10 +11354,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "147.79.79.194"
+        "145.223.124.111"
       ],
       "dns_aaaa": [
-        "2a02:4780:4c:fa2e:48ce:4b97:aa58:4fc8"
+        "2a02:4780:4a:784:10ff:7021:efc6:c998"
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
@@ -11498,6 +11567,19 @@
     },
     {
       "fuzzer": "bitsquatting",
+      "domain": "cck.ca",
+      "dns_ns": [
+        "isdns1.indieserve.net"
+      ],
+      "dns_a": [
+        "199.212.143.9"
+      ],
+      "dns_mx": [
+        "cck.ca"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
       "domain": "cac.ca",
       "dns_ns": [
         "dns1.cscdns.net"
@@ -11516,7 +11598,7 @@
         "a1-29.akam.net"
       ],
       "dns_a": [
-        "23.62.119.12"
+        "23.43.211.31"
       ],
       "dns_mx": [
         "eu-smtp-inbound-1.mimecast.com"
@@ -11696,10 +11778,10 @@
         "edns1.ultradns.biz"
       ],
       "dns_a": [
-        "13.32.179.105"
+        "18.238.152.119"
       ],
       "dns_aaaa": [
-        "2600:9000:2840:2600:17:27c8:dc00:93a1"
+        "2600:9000:2350:2400:17:27c8:dc00:93a1"
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
@@ -11811,19 +11893,6 @@
     },
     {
       "fuzzer": "replacement",
-      "domain": "ccf.ca",
-      "dns_ns": [
-        "ns1.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "replacement",
       "domain": "cxc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -11856,6 +11925,19 @@
       ],
       "dns_mx": [
         "mx156.hostedmxserver.com"
+      ]
+    },
+    {
+      "fuzzer": "replacement",
+      "domain": "ccf.ca",
+      "dns_ns": [
+        "ns1.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -11914,7 +11996,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12377,7 +12459,7 @@
         "ns1.torresdns.com"
       ],
       "dns_a": [
-        "23.92.212.165"
+        "23.92.212.164"
       ]
     },
     {
@@ -12429,7 +12511,7 @@
         "ns-116.awsdns-14.com"
       ],
       "dns_a": [
-        "18.160.10.28"
+        "18.154.110.30"
       ]
     },
     {
@@ -12550,7 +12632,7 @@
         "ns1.dan.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ]
     },
     {
@@ -12624,7 +12706,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12680,7 +12762,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12714,19 +12796,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cer-rec.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cer-rec.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -12743,13 +12812,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cer-rec.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cer-rec.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12769,7 +12851,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12846,7 +12928,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12902,7 +12984,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12936,19 +13018,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "chrc-ccdp.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "chrc-ccdp.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -12965,13 +13034,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "chrc-ccdp.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "chrc-ccdp.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -12991,7 +13073,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13068,7 +13150,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13124,7 +13206,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13158,19 +13240,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cmhc-schl.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cmhc-schl.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -13187,13 +13256,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cmhc-schl.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cmhc-schl.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13213,7 +13295,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13304,7 +13386,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13360,7 +13442,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13394,19 +13476,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cnsc-ccsn.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cnsc-ccsn.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -13423,13 +13492,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cnsc-ccsn.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cnsc-ccsn.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13449,7 +13531,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13526,7 +13608,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13582,7 +13664,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13595,7 +13677,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -13616,19 +13698,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "crcc-ccetp.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "crcc-ccetp.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -13645,13 +13714,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "crcc-ccetp.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "crcc-ccetp.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13671,7 +13753,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13748,7 +13830,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13804,7 +13886,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13838,19 +13920,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "csc-scc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "csc-scc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -13867,13 +13936,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "csc-scc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "csc-scc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13893,7 +13975,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -13970,7 +14052,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14026,7 +14108,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14060,19 +14142,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "cse-cst.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "cse-cst.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -14089,13 +14158,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "cse-cst.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "cse-cst.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14115,7 +14197,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14192,7 +14274,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14248,7 +14330,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14282,15 +14364,12 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "csps-efpc.gvc.ca",
+      "domain": "csps-efpc.tgc.ca",
       "dns_ns": [
-        "ns3.afternic.com"
+        "!ServFail"
       ],
       "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
+        "!ServFail"
       ]
     },
     {
@@ -14311,13 +14390,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "csps-efpc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "csps-efpc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14337,7 +14429,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14414,7 +14506,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14470,7 +14562,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14483,7 +14575,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -14504,19 +14596,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "dec-ced.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "dec-ced.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -14533,13 +14612,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "dec-ced.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "dec-ced.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14559,7 +14651,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14643,7 +14735,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14699,7 +14791,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14733,19 +14825,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "dfo-mpo.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "dfo-mpo.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -14762,13 +14841,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "dfo-mpo.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "dfo-mpo.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14788,7 +14880,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -14976,9 +15068,6 @@
       ],
       "dns_a": [
         "!ServFail"
-      ],
-      "dns_mx": [
-        "!ServFail"
       ]
     },
     {
@@ -15015,19 +15104,6 @@
     },
     {
       "fuzzer": "bitsquatting",
-      "domain": "udc.ca",
-      "dns_ns": [
-        "ns1.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
       "domain": "edk.ca",
       "dns_ns": [
         "ns1.rochendns.com"
@@ -15050,6 +15126,19 @@
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "udc.ca",
+      "dns_ns": [
+        "ns1.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -15201,7 +15290,7 @@
         "a1-29.akam.net"
       ],
       "dns_a": [
-        "23.62.119.12"
+        "23.204.188.36"
       ],
       "dns_mx": [
         "eu-smtp-inbound-1.mimecast.com"
@@ -15274,19 +15363,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "esdc.ca",
-      "dns_ns": [
-        "ns1.afetnic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "edrc.ca",
       "dns_ns": [
         "ns09.domaincontrol.com"
@@ -15335,6 +15411,19 @@
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "esdc.ca",
+      "dns_ns": [
+        "ns1.afetnic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -15721,7 +15810,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -15777,7 +15866,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -15811,19 +15900,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "feddevontario.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "feddevontario.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -15840,13 +15916,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "feddevontario.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "feddevontario.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -15866,7 +15955,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -15943,7 +16032,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -15999,7 +16088,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16033,19 +16122,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "fintrac-canafe.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "fintrac-canafe.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -16062,13 +16138,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "fintrac-canafe.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "fintrac-canafe.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16088,7 +16177,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16165,7 +16254,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16221,7 +16310,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16255,19 +16344,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "fja-cmf.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "fja-cmf.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -16284,13 +16360,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "fja-cmf.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "fja-cmf.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16310,7 +16399,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16562,7 +16651,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16659,12 +16748,25 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "ggi.ca",
+      "dns_ns": [
+        "ns1.neolore.com"
+      ],
+      "dns_a": [
+        "160.153.0.147"
+      ],
+      "dns_mx": [
+        "ggi-ca.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16677,7 +16779,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16690,7 +16792,7 @@
         "ns3.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -16703,23 +16805,10 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "ggi.ca",
-      "dns_ns": [
-        "ns1.neolore.com"
-      ],
-      "dns_a": [
-        "160.153.0.147"
-      ],
-      "dns_mx": [
-        "ggi-ca.mail.protection.outlook.com"
       ]
     },
     {
@@ -17038,7 +17127,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17463,7 +17552,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17519,7 +17608,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17553,19 +17642,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "grainscanada.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "grainscanada.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -17582,13 +17658,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "grainscanada.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "grainscanada.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17608,7 +17697,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17724,6 +17813,9 @@
       ],
       "dns_a": [
         "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -17733,7 +17825,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17789,7 +17881,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17802,7 +17894,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -17823,26 +17915,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "ic.tgc.ca",
-      "dns_a": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "insertion",
-      "domain": "ic.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "ic.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -17859,13 +17931,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "ic.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "ic.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17885,7 +17970,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -17937,10 +18022,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "145.223.124.173"
+        "145.223.124.123"
       ],
       "dns_aaaa": [
-        "2a02:4780:4b:cc84:8817:8e38:bc54:cac"
+        "2a02:4780:4a:bd5c:22ac:eee0:6550:4d88"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -18265,7 +18350,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18321,7 +18406,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18334,7 +18419,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -18355,19 +18440,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "infrastructure.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "infrastructure.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -18384,13 +18456,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "infrastructure.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "infrastructure.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18410,7 +18495,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18487,7 +18572,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18543,7 +18628,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18556,7 +18641,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -18577,15 +18662,9 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "inspection.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
+      "domain": "inspection.tgc.ca",
       "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
+        "!ServFail"
       ]
     },
     {
@@ -18606,13 +18685,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "inspection.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "inspection.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18632,7 +18724,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18722,7 +18814,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18778,7 +18870,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18812,19 +18904,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "international.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "international.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -18841,13 +18920,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "international.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "international.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18867,7 +18959,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -18970,7 +19062,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -19026,7 +19118,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -19039,7 +19131,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -19060,19 +19152,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "justice.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "justice.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -19089,13 +19168,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "justice.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "justice.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -19115,7 +19207,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -19324,19 +19416,6 @@
     },
     {
       "fuzzer": "bitsquatting",
-      "domain": "lint.ca",
-      "dns_ns": [
-        "ns1.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
       "domain": "mmnt.ca",
       "dns_ns": [
         "ns33.domaincontrol.com"
@@ -19346,6 +19425,19 @@
       ],
       "dns_mx": [
         "mmnt-ca.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "lint.ca",
+      "dns_ns": [
+        "ns1.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -19516,7 +19608,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -19542,7 +19634,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -19722,12 +19814,22 @@
     },
     {
       "fuzzer": "bitsquatting",
+      "domain": "nff.ca",
+      "dns_ns": [
+        "ns37.domaincontrol.com"
+      ],
+      "dns_a": [
+        "15.197.204.56"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
       "domain": "ffb.ca",
       "dns_ns": [
         "ns1.dan.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ]
     },
     {
@@ -19737,20 +19839,10 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "nff.ca",
-      "dns_ns": [
-        "ns37.domaincontrol.com"
-      ],
-      "dns_a": [
-        "15.197.204.56"
       ]
     },
     {
@@ -19854,16 +19946,6 @@
     },
     {
       "fuzzer": "homoglyph",
-      "domain": "nfld.ca",
-      "dns_ns": [
-        "ns1.dan.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ]
-    },
-    {
-      "fuzzer": "homoglyph",
       "domain": "nflb.ca",
       "dns_ns": [
         "ns1.hover.com"
@@ -19873,6 +19955,16 @@
       ],
       "dns_mx": [
         "smtp.google.com"
+      ]
+    },
+    {
+      "fuzzer": "homoglyph",
+      "domain": "nfld.ca",
+      "dns_ns": [
+        "ns1.dan.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
       ]
     },
     {
@@ -20014,16 +20106,6 @@
     },
     {
       "fuzzer": "replacement",
-      "domain": "nfg.ca",
-      "dns_ns": [
-        "ns1.dan.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ]
-    },
-    {
-      "fuzzer": "replacement",
       "domain": "hfb.ca",
       "dns_ns": [
         "ns41.domaincontrol.com"
@@ -20046,6 +20128,16 @@
       ],
       "dns_mx": [
         "mx156.hostedmxserver.com"
+      ]
+    },
+    {
+      "fuzzer": "replacement",
+      "domain": "nfg.ca",
+      "dns_ns": [
+        "ns1.dan.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
       ]
     },
     {
@@ -20085,7 +20177,7 @@
         "a1-62.akam.net"
       ],
       "dns_a": [
-        "23.218.216.198"
+        "23.195.81.154"
       ],
       "dns_mx": [
         "nbf-ca.mail.protection.outlook.com"
@@ -20149,7 +20241,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20205,7 +20297,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20239,19 +20331,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "nrcan.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "nrcan.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -20268,13 +20347,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "nrcan.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "nrcan.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20294,7 +20386,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20378,7 +20470,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20434,7 +20526,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20468,19 +20560,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "nserc-crsng.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "nserc-crsng.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -20497,13 +20576,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "nserc-crsng.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "nserc-crsng.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20523,7 +20615,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20615,7 +20707,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20671,7 +20763,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20684,7 +20776,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -20705,19 +20797,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "oci-bec.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "oci-bec.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -20734,13 +20813,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "oci-bec.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "oci-bec.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20760,7 +20852,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20840,7 +20932,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20896,7 +20988,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20930,19 +21022,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "osfi-bsif.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "osfi-bsif.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -20959,13 +21038,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "osfi-bsif.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "osfi-bsif.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -20985,7 +21077,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21062,7 +21154,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21118,7 +21210,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21152,19 +21244,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "pc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "pc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -21181,13 +21260,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "pc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "pc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21207,7 +21299,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21297,7 +21389,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21353,7 +21445,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21366,7 +21458,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -21387,19 +21479,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "ppsc-sppc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "ppsc-sppc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -21416,13 +21495,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "ppsc-sppc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "ppsc-sppc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21442,7 +21534,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21516,7 +21608,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21572,7 +21664,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21585,7 +21677,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -21606,26 +21698,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "publicsafety.tgc.ca",
-      "dns_a": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "insertion",
-      "domain": "publicsafety.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "publicsafety.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -21642,13 +21714,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "publicsafety.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "publicsafety.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21668,7 +21753,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21745,7 +21830,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21801,7 +21886,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21814,7 +21899,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -21835,19 +21920,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "rcaanc-cirnac.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "rcaanc-cirnac.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -21864,13 +21936,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "rcaanc-cirnac.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "rcaanc-cirnac.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21890,7 +21975,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -21967,7 +22052,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22023,7 +22108,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22036,7 +22121,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -22053,19 +22138,6 @@
       ],
       "dns_aaaa": [
         "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "insertion",
-      "domain": "rcmp-grc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
       ]
     },
     {
@@ -22087,9 +22159,15 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "rcmp-grc.tgc.ca",
+      "domain": "rcmp-grc.gvc.ca",
       "dns_ns": [
-        "!ServFail"
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
       ]
     },
     {
@@ -22099,7 +22177,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22119,7 +22197,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22222,7 +22300,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22278,7 +22356,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22299,6 +22377,13 @@
     },
     {
       "fuzzer": "homoglyph",
+      "domain": "sac-isc.ge.ca",
+      "dns_a": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "homoglyph",
       "domain": "sac-isc.qe.ca",
       "dns_ns": [
         "!ServFail"
@@ -22308,19 +22393,6 @@
       ],
       "dns_aaaa": [
         "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "insertion",
-      "domain": "sac-isc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
       ]
     },
     {
@@ -22341,13 +22413,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "sac-isc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "sac-isc.tgc.ca",
+      "dns_ns": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "sac-isc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22367,7 +22459,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22654,7 +22746,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22710,7 +22802,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22723,7 +22815,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -22744,19 +22836,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "sshrc-crsh.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "sshrc-crsh.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -22773,13 +22852,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "sshrc-crsh.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "sshrc-crsh.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22799,7 +22891,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22876,7 +22968,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22932,7 +23024,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -22945,7 +23037,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -22966,19 +23058,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "statcan.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "statcan.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -22995,13 +23074,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "statcan.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "statcan.tgc.ca",
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "statcan.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23021,7 +23120,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23098,7 +23197,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23154,7 +23253,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23188,19 +23287,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "tc.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "tc.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -23217,13 +23303,33 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "tc.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "tc.tgc.ca",
+      "dns_ns": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "tc.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23243,7 +23349,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23333,7 +23439,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23389,7 +23495,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23423,19 +23529,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "veterans.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "veterans.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -23452,13 +23545,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "veterans.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "veterans.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23478,7 +23584,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23565,7 +23671,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23621,7 +23727,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23655,19 +23761,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "vrab-tacra.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "vrab-tacra.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -23684,13 +23777,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "vrab-tacra.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "vrab-tacra.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23710,7 +23816,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23787,7 +23893,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23843,7 +23949,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23856,7 +23962,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -23877,19 +23983,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "tsb.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "tsb.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -23906,13 +23999,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "tsb.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "tsb.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -23932,7 +24038,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -24009,7 +24115,7 @@
         "ns5.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -24065,7 +24171,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -24099,19 +24205,6 @@
     },
     {
       "fuzzer": "insertion",
-      "domain": "wd-deo.gvc.ca",
-      "dns_ns": [
-        "ns3.afternic.com"
-      ],
-      "dns_a": [
-        "13.248.169.48"
-      ],
-      "dns_mx": [
-        ""
-      ]
-    },
-    {
-      "fuzzer": "insertion",
       "domain": "wd-deo.zgc.ca",
       "dns_ns": [
         "ns1.namefind.com"
@@ -24128,13 +24221,26 @@
       ]
     },
     {
+      "fuzzer": "insertion",
+      "domain": "wd-deo.gvc.ca",
+      "dns_ns": [
+        "ns3.afternic.com"
+      ],
+      "dns_a": [
+        "166.117.53.61"
+      ],
+      "dns_mx": [
+        ""
+      ]
+    },
+    {
       "fuzzer": "repetition",
       "domain": "wd-deo.ggc.ca",
       "dns_ns": [
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
@@ -24154,7 +24260,7 @@
         "ns1.afternic.com"
       ],
       "dns_a": [
-        "13.248.169.48"
+        "166.117.53.61"
       ],
       "dns_mx": [
         ""
