@@ -29,10 +29,10 @@
     {
       "fuzzer": "addition",
       "domain": "canadad.ca",
-      "dns_ns": [
+      "dns_a": [
         "!ServFail"
       ],
-      "dns_a": [
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -95,10 +95,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "147.79.120.108"
+        "147.79.120.58"
       ],
       "dns_aaaa": [
-        "2a02:4780:4f:21e4:8282:8ee4:a2f3:1385"
+        "2a02:4780:4f:908c:bf93:c528:3fe0:fd65"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -1743,12 +1743,9 @@
       ]
     },
     {
-      "fuzzer": "bitsquatting",
-      "domain": "crtc.ec.ca",
+      "fuzzer": "addition",
+      "domain": "crtc.gcw.ca",
       "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
         "!ServFail"
       ]
     },
@@ -1795,10 +1792,17 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "crtc.ec.ca",
+      "dns_ns": [
+        "!ServFail"
       ]
     },
     {
@@ -1995,13 +1999,6 @@
       ]
     },
     {
-      "fuzzer": "addition",
-      "domain": "cyber.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ]
-    },
-    {
       "fuzzer": "bitsquatting",
       "domain": "cyber.ec.ca",
       "dns_ns": [
@@ -2054,7 +2051,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -2192,10 +2189,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "77.37.76.123"
+        "147.79.120.157"
       ],
       "dns_aaaa": [
-        "2a02:4780:4f:2268:3181:44e6:3111:cf7e"
+        "2a02:4780:4f:f24a:e88c:8b1e:87d6:602e"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -2350,7 +2347,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -2421,6 +2418,16 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "irb-cisr.gcb.ca",
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "irb-cisr.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -2483,13 +2490,6 @@
       ]
     },
     {
-      "fuzzer": "addition",
-      "domain": "irb-cisr.gcb.ca",
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
       "fuzzer": "bitsquatting",
       "domain": "irb-cisr.gk.ca",
       "dns_ns": [
@@ -2532,7 +2532,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -2687,19 +2687,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "library-archives.canadad.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "library-archives.canadai.ca",
       "dns_ns": [
         "ns1.lander.d.parity.domains"
@@ -2762,6 +2749,13 @@
       ]
     },
     {
+      "fuzzer": "addition",
+      "domain": "library-archives.canada1.ca",
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "bitsquatting",
       "domain": "library-archives.canade.ca",
       "dns_ns": [
@@ -2806,13 +2800,6 @@
       "domain": "library-archives.banada.ca",
       "dns_a": [
         "66.96.160.154"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "library-archives.kanada.ca",
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -3094,6 +3081,9 @@
     {
       "fuzzer": "addition",
       "domain": "mpcc-cppm.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -3126,16 +3116,6 @@
       "domain": "mpcc-cppm.gc3.ca",
       "dns_a": [
         "74.220.199.6"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "mpcc-cppm.ec.ca",
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -3185,6 +3165,13 @@
       ],
       "dns_mx": [
         "localhost"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "mpcc-cppm.ec.ca",
+      "dns_ns": [
+        "!ServFail"
       ]
     },
     {
@@ -3363,19 +3350,6 @@
       ],
       "dns_mx": [
         "nature-ca.mail.protection.outlook.com"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "nature4.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -3575,7 +3549,7 @@
         "ns1.parklogictestns1.com"
       ],
       "dns_a": [
-        "162.4.84.249"
+        "162.4.84.248"
       ]
     },
     {
@@ -3637,19 +3611,6 @@
       ],
       "dns_a": [
         "146.190.191.35"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "ncc-ccn.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -3719,11 +3680,18 @@
       ]
     },
     {
-      "fuzzer": "bitsquatting",
-      "domain": "ncc-ccn.ec.ca",
+      "fuzzer": "addition",
+      "domain": "ncc-ccn.gcb.ca",
       "dns_ns": [
         "!ServFail"
       ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "ncc-ccn.ec.ca",
       "dns_a": [
         "!ServFail"
       ]
@@ -3771,7 +3739,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -3913,7 +3881,7 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "northern-pipeline.canada1.ca",
+      "domain": "northern-pipeline.canada7.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -3926,7 +3894,7 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "northern-pipeline.canada7.ca",
+      "domain": "northern-pipeline.canadad.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -4002,21 +3970,11 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "northern-pipeline.canadad.ca",
+      "domain": "northern-pipeline.canada1.ca",
       "dns_ns": [
         "!ServFail"
       ],
       "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "northern-pipeline.kanada.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
         "!ServFail"
       ]
     },
@@ -4140,7 +4098,7 @@
         "ns1.parklogic.com"
       ],
       "dns_a": [
-        "162.4.84.215"
+        "162.4.84.255"
       ],
       "dns_mx": [
         "mx156.hostedmxserver.com"
@@ -4316,19 +4274,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "nrc.canadad.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "nrc.canadai.ca",
       "dns_ns": [
         "ns1.lander.d.parity.domains"
@@ -4393,20 +4338,14 @@
     {
       "fuzzer": "addition",
       "domain": "nrc.canada1.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_aaaa": [
         "!ServFail"
       ]
     },
     {
-      "fuzzer": "bitsquatting",
-      "domain": "nrc.kanada.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
+      "fuzzer": "addition",
+      "domain": "nrc.canadad.ca",
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -4786,7 +4725,13 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "nrc-cnrc.ec.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -5124,7 +5069,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -5405,7 +5350,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -5633,9 +5578,6 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "pco.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -5834,19 +5776,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "pm.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "pm.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -5861,19 +5790,6 @@
     {
       "fuzzer": "addition",
       "domain": "pm.gcn.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "pm.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -5967,7 +5883,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -6105,10 +6021,10 @@
         "aster.dns-parking.com"
       ],
       "dns_a": [
-        "147.79.120.177"
+        "147.79.120.165"
       ],
       "dns_aaaa": [
-        "2a02:4780:4e:4aa2:90cb:eec9:d636:6092"
+        "2a02:4780:4f:b1ab:575f:ac0d:1b5d:c8bf"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -6127,19 +6043,6 @@
       ],
       "dns_mx": [
         "pmprbcepmb-gc-ca01c.mail.protection.outlook.com"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "pmprb-cepmb.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -6409,6 +6312,13 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "publications.gcb.ca",
+      "dns_a": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "publications.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -6423,6 +6333,19 @@
     {
       "fuzzer": "addition",
       "domain": "publications.gcn.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "publications.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -6461,8 +6384,14 @@
       ]
     },
     {
-      "fuzzer": "addition",
-      "domain": "publications.gcw.ca",
+      "fuzzer": "bitsquatting",
+      "domain": "publications.ec.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
       "dns_aaaa": [
         "!ServFail"
       ]
@@ -6510,20 +6439,10 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "publications.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -6668,6 +6587,19 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "science.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "science.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -6695,7 +6627,13 @@
     {
       "fuzzer": "addition",
       "domain": "science.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -6729,6 +6667,9 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "science.ec.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -6779,7 +6720,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -6930,6 +6871,19 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "tbs-sct.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "tbs-sct.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -6995,13 +6949,6 @@
       ]
     },
     {
-      "fuzzer": "addition",
-      "domain": "tbs-sct.gcb.ca",
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
       "fuzzer": "bitsquatting",
       "domain": "tbs-sct.ec.ca",
       "dns_ns": [
@@ -7057,7 +7004,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -7208,9 +7155,6 @@
       ],
       "dns_a": [
         "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -7242,6 +7186,9 @@
     {
       "fuzzer": "addition",
       "domain": "travel.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -7470,7 +7417,7 @@
         "ns1.hastydns.com"
       ],
       "dns_a": [
-        "212.7.194.53"
+        "69.162.80.54"
       ]
     }
   ],
@@ -7531,6 +7478,9 @@
         "!ServFail"
       ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -7617,7 +7567,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -7821,6 +7771,9 @@
     {
       "fuzzer": "addition",
       "domain": "acoa-apeca.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -8365,19 +8318,6 @@
     },
     {
       "fuzzer": "replacement",
-      "domain": "wecl.ca",
-      "dns_ns": [
-        "ns1.hostport.ca"
-      ],
-      "dns_a": [
-        "162.214.69.89"
-      ],
-      "dns_mx": [
-        "usa.mx1.mailanyone.net"
-      ]
-    },
-    {
-      "fuzzer": "replacement",
       "domain": "aecp.ca",
       "dns_ns": [
         "ns1.whc.ca"
@@ -8604,7 +8544,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -8753,9 +8693,6 @@
     {
       "fuzzer": "addition",
       "domain": "asc-csa.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -8885,7 +8822,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -9205,10 +9142,10 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "bdk.ca",
-      "dns_ns": [
+      "dns_a": [
         "!ServFail"
       ],
-      "dns_a": [
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -9248,7 +9185,7 @@
         "ns1.siteground.net"
       ],
       "dns_a": [
-        "34.160.17.71"
+        "34.120.190.48"
       ],
       "dns_mx": [
         "mx10.antispam.mailspamprotection.com"
@@ -9531,7 +9468,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -9782,7 +9719,7 @@
         "ns1.parklogic.com"
       ],
       "dns_a": [
-        "162.4.84.215"
+        "162.4.84.255"
       ],
       "dns_mx": [
         "mx156.hostedmxserver.com"
@@ -9917,7 +9854,7 @@
         "ns-1258.awsdns-29.org"
       ],
       "dns_a": [
-        "3.169.173.11"
+        "52.84.158.15"
       ],
       "dns_mx": [
         "mh1.cpg-gpc.ca"
@@ -10943,7 +10880,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -11120,22 +11057,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "cbcu.ca",
-      "dns_ns": [
-        "ns1.central1.com"
-      ],
-      "dns_a": [
-        "13.32.230.108"
-      ],
-      "dns_aaaa": [
-        "2600:9000:2004:1800:b:8f7b:67c0:93a1"
-      ],
-      "dns_mx": [
-        "d402294.a.ess.ca.barracudanetworks.com"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "cbch.ca",
       "dns_ns": [
         "ns1.cbch.ca"
@@ -11302,6 +11223,22 @@
       ],
       "dns_mx": [
         "mailroot8.namespro.ca"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "cbcu.ca",
+      "dns_ns": [
+        "ns1.central1.com"
+      ],
+      "dns_a": [
+        "52.85.129.58"
+      ],
+      "dns_aaaa": [
+        "2600:9000:2004:4600:b:8f7b:67c0:93a1"
+      ],
+      "dns_mx": [
+        "d402294.a.ess.ca.barracudanetworks.com"
       ]
     },
     {
@@ -11699,7 +11636,7 @@
       "fuzzer": "insertion",
       "domain": "cnbc.ca",
       "dns_ns": [
-        "ns1.webnames.ca"
+        "andronicus.ns.cloudflare.com"
       ],
       "dns_a": [
         "185.230.63.107"
@@ -12046,9 +11983,6 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "cbsa-asfc.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -12643,10 +12577,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "148.135.128.132"
+        "147.79.120.219"
       ],
       "dns_aaaa": [
-        "2a02:4780:4e:41c9:415c:1df8:623:5ff9"
+        "2a02:4780:4f:43e7:1af8:2142:3894:a628"
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
@@ -13118,7 +13052,7 @@
         "99.86.101.40"
       ],
       "dns_aaaa": [
-        "2600:9000:212d:1000:17:27c8:dc00:93a1"
+        "2600:9000:2364:2800:17:27c8:dc00:93a1"
       ],
       "dns_mx": [
         "alt1.aspmx.l.google.com"
@@ -13185,6 +13119,19 @@
     },
     {
       "fuzzer": "replacement",
+      "domain": "fcc.ca",
+      "dns_ns": [
+        "ns-1415.awsdns-48.org"
+      ],
+      "dns_a": [
+        "143.204.160.110"
+      ],
+      "dns_mx": [
+        "fcc-ca.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "replacement",
       "domain": "xcc.ca",
       "dns_ns": [
         "ns1.parklogic.com"
@@ -13236,19 +13183,6 @@
       ],
       "dns_mx": [
         "mail.mailerhost.net"
-      ]
-    },
-    {
-      "fuzzer": "replacement",
-      "domain": "fcc.ca",
-      "dns_ns": [
-        "ns-1415.awsdns-48.org"
-      ],
-      "dns_a": [
-        "3.169.173.35"
-      ],
-      "dns_mx": [
-        "fcc-ca.mail.protection.outlook.com"
       ]
     },
     {
@@ -13732,7 +13666,7 @@
         "ns1.torresdns.com"
       ],
       "dns_a": [
-        "23.92.212.164"
+        "23.92.212.163"
       ]
     },
     {
@@ -13784,7 +13718,7 @@
         "ns-116.awsdns-14.com"
       ],
       "dns_a": [
-        "143.204.1.20"
+        "143.204.160.111"
       ]
     },
     {
@@ -14226,9 +14160,6 @@
       ],
       "dns_a": [
         "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -14353,7 +14284,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -14634,7 +14565,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -14774,13 +14705,6 @@
       "dns_a": [
         "!ServFail"
       ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "various",
-      "domain": "cmhc-schlgc.ca",
       "dns_aaaa": [
         "!ServFail"
       ]
@@ -15083,19 +15007,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "crcc-ccetp.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "crcc-ccetp.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -15161,6 +15072,16 @@
       ]
     },
     {
+      "fuzzer": "addition",
+      "domain": "crcc-ccetp.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "bitsquatting",
       "domain": "crcc-ccetp.ec.ca",
       "dns_ns": [
@@ -15216,7 +15137,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -15497,7 +15418,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -15778,7 +15699,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -15965,19 +15886,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "csps-efpc.gcw.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "csps-efpc.gca.ca",
       "dns_ns": [
         "ns5.afternic.com"
@@ -16001,6 +15909,16 @@
       "domain": "csps-efpc.gc3.ca",
       "dns_a": [
         "74.220.199.6"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "csps-efpc.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -16287,9 +16205,6 @@
     {
       "fuzzer": "bitsquatting",
       "domain": "dec-ced.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -16340,7 +16255,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -16496,13 +16411,7 @@
     {
       "fuzzer": "addition",
       "domain": "dfo-mpo.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -16522,19 +16431,6 @@
     {
       "fuzzer": "addition",
       "domain": "dfo-mpo.gcn.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "dfo-mpo.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -16628,7 +16524,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -16919,6 +16815,13 @@
     },
     {
       "fuzzer": "bitsquatting",
+      "domain": "eec.ca",
+      "dns_a": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
       "domain": "efc.ca",
       "dns_ns": [
         "!ServFail"
@@ -16937,6 +16840,9 @@
         "!ServFail"
       ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -17029,16 +16935,6 @@
       ],
       "dns_mx": [
         "mx00.ionos.com"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
-      "domain": "eec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -17156,7 +17052,7 @@
         "a1-29.akam.net"
       ],
       "dns_a": [
-        "23.203.217.101"
+        "23.49.129.49"
       ],
       "dns_mx": [
         "eu-smtp-inbound-1.mimecast.com"
@@ -17344,9 +17240,6 @@
     {
       "fuzzer": "omission",
       "domain": "ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -17629,19 +17522,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "feddevontario.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "feddevontario.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -17656,19 +17536,6 @@
     {
       "fuzzer": "addition",
       "domain": "feddevontario.gcn.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "feddevontario.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -17707,8 +17574,18 @@
       ]
     },
     {
+      "fuzzer": "addition",
+      "domain": "feddevontario.gcw.ca",
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
       "fuzzer": "bitsquatting",
       "domain": "feddevontario.ec.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -17903,6 +17780,19 @@
       ],
       "dns_mx": [
         "fintraccanafe-gc-ca01i.mail.protection.outlook.com"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "fintrac-canafe.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -18176,7 +18066,13 @@
     {
       "fuzzer": "addition",
       "domain": "fja-cmf.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -18196,6 +18092,19 @@
     {
       "fuzzer": "addition",
       "domain": "fja-cmf.gcn.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "fja-cmf.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -18231,13 +18140,6 @@
       "domain": "fja-cmf.gc3.ca",
       "dns_a": [
         "74.220.199.6"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "fja-cmf.gcw.ca",
-      "dns_aaaa": [
-        "!ServFail"
       ]
     },
     {
@@ -18919,6 +18821,16 @@
     },
     {
       "fuzzer": "addition",
+      "domain": "ggw.ca",
+      "dns_ns": [
+        "ns1.atom.com"
+      ],
+      "dns_a": [
+        "52.20.84.62"
+      ]
+    },
+    {
+      "fuzzer": "addition",
       "domain": "gga.ca",
       "dns_ns": [
         "dns.internic.ca"
@@ -19151,6 +19063,19 @@
       ],
       "dns_mx": [
         "mx.g-g.ca"
+      ]
+    },
+    {
+      "fuzzer": "insertion",
+      "domain": "ghg.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_a": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
@@ -19472,6 +19397,9 @@
     {
       "fuzzer": "addition",
       "domain": "grainscanada.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -19601,7 +19529,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.222"
+        "64.190.63.111"
       ],
       "dns_mx": [
         "localhost"
@@ -19933,7 +19861,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -20084,10 +20012,10 @@
         "ns1.dns-parking.com"
       ],
       "dns_a": [
-        "77.37.76.232"
+        "147.79.120.43"
       ],
       "dns_aaaa": [
-        "2a02:4780:4e:b9f:8bf:72ba:7975:58f8"
+        "2a02:4780:50:24f9:e567:6176:933:2946"
       ],
       "dns_mx": [
         "mx1.hostinger.com"
@@ -20513,7 +20441,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -21088,7 +21016,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -21385,7 +21313,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -21888,7 +21816,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -22373,6 +22301,19 @@
     },
     {
       "fuzzer": "replacement",
+      "domain": "nrb.ca",
+      "dns_ns": [
+        "ns1.parklogic.com"
+      ],
+      "dns_a": [
+        "162.4.84.215"
+      ],
+      "dns_mx": [
+        "mx156.hostedmxserver.com"
+      ]
+    },
+    {
+      "fuzzer": "replacement",
       "domain": "nfg.ca",
       "dns_ns": [
         "ns1.dan.com"
@@ -22411,7 +22352,7 @@
         "a1-62.akam.net"
       ],
       "dns_a": [
-        "23.46.228.165"
+        "23.219.78.135"
       ],
       "dns_mx": [
         "nbf-ca.mail.protection.outlook.com"
@@ -22804,19 +22745,6 @@
     },
     {
       "fuzzer": "bitsquatting",
-      "domain": "nserc-crsng.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
       "domain": "nserc-crsng.gk.ca",
       "dns_ns": [
         "!ServFail"
@@ -22858,7 +22786,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -23105,9 +23033,6 @@
         "!ServFail"
       ],
       "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
         "!ServFail"
       ]
     },
@@ -23719,7 +23644,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -24013,7 +23938,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -24572,7 +24497,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -25160,7 +25085,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -26946,19 +26871,6 @@
     },
     {
       "fuzzer": "addition",
-      "domain": "tsb.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
       "domain": "tsb.gcf.ca",
       "dns_ns": [
         "!ServFail"
@@ -26973,19 +26885,6 @@
     {
       "fuzzer": "addition",
       "domain": "tsb.gcn.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "addition",
-      "domain": "tsb.gcw.ca",
       "dns_ns": [
         "!ServFail"
       ],
@@ -27021,6 +26920,23 @@
       "domain": "tsb.gc3.ca",
       "dns_a": [
         "74.220.199.6"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "tsb.gcb.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
+      ]
+    },
+    {
+      "fuzzer": "addition",
+      "domain": "tsb.gcw.ca",
+      "dns_ns": [
+        "!ServFail"
       ]
     },
     {
@@ -27079,7 +26995,7 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
@@ -27228,9 +27144,6 @@
     {
       "fuzzer": "addition",
       "domain": "wd-deo.gcb.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
       "dns_a": [
         "!ServFail"
       ],
@@ -27306,19 +27219,6 @@
     },
     {
       "fuzzer": "bitsquatting",
-      "domain": "wd-deo.ec.ca",
-      "dns_ns": [
-        "!ServFail"
-      ],
-      "dns_a": [
-        "!ServFail"
-      ],
-      "dns_aaaa": [
-        "!ServFail"
-      ]
-    },
-    {
-      "fuzzer": "bitsquatting",
       "domain": "wd-deo.gk.ca",
       "dns_ns": [
         "!ServFail"
@@ -27360,10 +27260,20 @@
         "ns1.sedoparking.com"
       ],
       "dns_a": [
-        "64.190.63.111"
+        "64.190.63.222"
       ],
       "dns_mx": [
         "localhost"
+      ]
+    },
+    {
+      "fuzzer": "bitsquatting",
+      "domain": "wd-deo.ec.ca",
+      "dns_ns": [
+        "!ServFail"
+      ],
+      "dns_aaaa": [
+        "!ServFail"
       ]
     },
     {
